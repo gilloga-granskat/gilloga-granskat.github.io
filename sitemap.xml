@@ -1,7 +1,16 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:video="http://www.google.com/schemas/sitemap-video/1.1" xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
   <url>
     <loc>https://www.xn--gillga-zxa.com/</loc>
     <lastmod>2026-12-14</lastmod>
+    <image:image><image:loc>https://www.xn--gillga-zxa.com/film-poster.jpg</image:loc></image:image>
+    <video:video>
+      <video:thumbnail_loc>https://www.xn--gillga-zxa.com/film-poster.jpg</video:thumbnail_loc>
+      <video:title>Gillöga AB, ta ansvar! – filmen</video:title>
+      <video:description>Tjugo år av rubriker om fastighetsbolaget Gillöga AB, från Gärdet 2006 till Kungsholmen 2026.</video:description>
+      <video:content_loc>https://www.xn--gillga-zxa.com/film.mp4</video:content_loc>
+      <video:duration>105</video:duration>
+      <video:publication_date>2026-12-14</video:publication_date>
+    </video:video>
   </url>
 </urlset>
