@@ -559,3 +559,10 @@ a.src-title, a.rec-title { text-decoration: underline; text-decoration-color: va
   .divs .dl { grid-column: 1 / -1; }
   .divs .dt { grid-column: 1; }
 }
+
+@media (max-width: 360px) {
+  .num { font-size: 1.7rem; }
+  .rating-figure { font-size: 3.4rem; gap: .35rem; }
+  .rating-pair { gap: .7rem; }
+  .is-weighted { padding-left: .7rem; }
+}
