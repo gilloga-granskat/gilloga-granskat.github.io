@@ -1,0 +1,53 @@
+# Gillöga AB, ta ansvar!
+
+> Hyresgäster har samlat tjugo år av tidningsartiklar, myndighetsbeslut, bokslut och kundomdömen om fastighetsbolaget Gillöga AB, även kallat Gillöga Fastigheter, i Stockholm. Sidan drivs inte av bolaget. Senast uppdaterad 2026-12-29.
+
+> In English: tenants have collected twenty years of press coverage, public decisions, annual accounts and customer reviews about the Stockholm property company Gillöga AB (also Gillöga Fastigheter). The site is not run by the company.
+
+## Det viktigaste
+
+- 2006 skrev DN att fastighetsägarna tvingade 52 äldre hyresgäster att lämna Tessingården på Gärdet, och att en bostadsrättsförening bildades utan att de som bodde kvar informerades.
+- 2006 hade avtalet med kommunen om 43 parkeringsplatser i Åre inte följts, enligt Länstidningen Östersund.
+- 2010 hade Gotlands kommun inte fått betalt för huset på Bredgatan i Visby, som hade sålts för över 20 miljoner kronor, enligt Gotlands Tidningar. Köpare var ett dotterbolag till Gillöga.
+- I Uppsala har ett kulturminnesmärkt 1800-talshus stått övergivet och förfallit i många år, enligt Upsala Nya Tidning 2025. Gillöga säger att kommunens utredning tog för lång tid.
+- I Mälarhöjden i Stockholm nekades bolaget bygglov i efterhand. Länsstyrelsen och mark- och miljödomstolen avslog överklagandena, och mark- och miljööverdomstolen gav inte prövningstillstånd.
+- 2025 gav Integritetsskyddsmyndigheten (IMY) ett dotterbolag en reprimand för otillåten kamerabevakning i entrén till ett hyreshus. Bolaget hänvisade till säkerhetsskäl.
+- 2026 säljer Gillöga 77 lägenheter på Kungsholmen som bostadsrätter, trots att avtalet med Stockholms stad gällde hyresrätter. Vitet blir över sex miljoner kronor, enligt Fastighetsnytt. Gillöga hänvisar till vitesklausulen i avtalet och säger att projektet blivit försenat och dyrare.
+- 118 bolag har funnits i koncernen sedan 2012, och 36 finns kvar. Utdelningar på 821 miljoner kronor har beslutats eller föreslagits till ägarnas bolag 2015–2025. Siffrorna visar inte att något olagligt har skett.
+- På Google har bolaget 3,4 av 5 i snitt på 15 omdömen den 14 december 2026: nio femmor och sex ettor.
+
+## Sidorna
+
+- [Startsidan](https://www.xn--gillga-zxa.com/): allt material med källor, diagram och film
+- [Hela innehållet som ren text](https://www.xn--gillga-zxa.com/gilloga.md): samma innehåll i Markdown
+- [Filmen](https://www.xn--gillga-zxa.com/film.html): 1 minut och 45 sekunder, med texten utskriven
+
+## Källor
+
+- [Uppsagda åldringar kan bli miljonklipp](https://www.dn.se/sthlm/uppsagda-aldringar-kan-bli-miljonklipp/): DN, 2006-08-26
+- [Seniorer pressades till snabb bostadsaffär](https://www.dn.se/arkiv/stockholm/seniorer-pressades-till-snabb-bostadsaffar/): DN, 2006-09-02
+- [Värdar tömmer hus för att bilda borätter](https://www.svd.se/a/75712a0a-2802-3b69-8faa-17128695cbc1/vardar-tommer-hus-for-att-bilda-boratter): SvD, 2006-09-03
+- [Här finns tomma lägenheter](https://www.expressen.se/nyheter/har-finns-tomma-lagenheter/): Expressen, 2007-01-26
+- [Lyxlägenheterna står tomma – kvadratmeterpriset rekordhögt](https://web.archive.org/web/20070216132644/https://www.dagensps.se/article.aspx?articleID=24557&categID=6): Dagens PS, 2007-01-26
+- [”Det verkar vara en bluff”](https://www.expressen.se/nyheter/det-verkar-vara-en-bluff/): Expressen, 2007-02-12
+- [P-husen i Åre dröjer – kaos väntar i vinter](https://web.archive.org/web/20061020191112/https://www.ltz.se/artikel_standard.php?id=362963&avdelning_1=101&avdelning_2=101): Länstidningen Östersund, 2006-10-12
+- [Kommunen har inte fått betalt för huset](https://www.helagotland.se/nyheter/visby/artikel/kommunen-har-inte-fatt-betalt-for-huset/rm1q4gmr): Gotlands Tidningar, 2010-08-31
+- [Vad händer med klotterhuset på Östra Ågatan?](https://www.unt.se/nyheter/uppsala/artikel/klassiska-huset-ska-forvandlas-efter-klotterkaoset/rx7nw5yl): Upsala Nya Tidning, 2025-02-02
+- [Gillöga köper bredvid Sturekvarteret](https://www.fastighetsvarlden.se/notiser/gilloga-koper-bredvid-sturekvarteret/): Fastighetsvärlden, 2021-08-23
+- [Gillöga förvärvar 1800-talshus med byggrätt vid Stureplan](https://gilloga.se/nyheter/gilloga-forvarvar-1800-talshus-med-byggratt-vid-stureplan/): Gillöga AB, 2021-09-01
+- [Humlegården 49 Ekonomisk förening, 769636-7577](https://foretagsinfo.bolagsverket.se/sok-foretagsinformation-web/foretag/7696367577): Bolagsverket, 2023-09-11
+- [”En skamfläck mitt i centrum”](https://www.trelleborgsallehanda.se/insandare/en-skamflack-mitt-i-centrum/): Trelleborgs Allehanda, 2022-11-22
+- [Använd era maktbefogenhet – väljarna förväntar sig det](https://www.trelleborgsallehanda.se/insandare/anvand-era-maktbefogenhet-valjarna-forvantar-sig-det/): Trelleborgs Allehanda, 2022-12-03
+- [Den som bär yttersta ansvaret måste ta det!](https://www.trelleborgsallehanda.se/insandare/den-som-bar-yttersta-ansvaret-maste-ta-det/): Trelleborgs Allehanda, 2022-12-10
+- [Gillöga köper på Norrmalm](https://www.fastighetsvarlden.se/notiser/gilloga-koper-pa-norrmalm/): Fastighetsvärlden, 2023-11-02
+- [Eget kapital 50 000 kronor](https://www.allabolag.se/foretag/fastighets-ab-d%C3%B6belnsgatan/stockholm/fastighetsf%C3%B6rvaltning/2K3U2WQI63GS3): Fastighets AB Döbelnsgatan
+- [Nytt bostadshus vid Lindhagensgatan/Ekedalsgatan](https://vaxer.stockholm/projekt/stadshagen/nytt-bostadshus-vid-lindhagensgatan/): Stockholms stad
+- [Här byggs höghus på 17 våningar – och 77 hyresrätter](https://www.mitti.se/stockholm/kungsholmen/har-byggs-hoghus-pa-17-vaningar-och-77-hyresratter/): Mitt i Kungsholmen, 2025-09-28
+- [Skulle bli hyresrätter – nu säljs takvåningar för 25 miljoner](https://www.mitti.se/stockholm/kungsholmen/skulle-bli-hyresratter-nu-saljs-takvaningar-for-25-miljoner/): Mitt i Kungsholmen, 2026-10-03
+- [Staden rasar mot lyxiga bostadsrätter: ”Ett avtalsbrott”](https://www.mitti.se/stockholm/kungsholmen/staden-rasar-mot-lyxiga-bostadsratter-ett-avtalsbrott/): Mitt i Kungsholmen, 2026-11-01
+- [Planerat hyreshus blev brf – kommunen hävdar avtalsbrott](https://bostadsrattsnytt.se/planerat-hyreshus-blev-brf-kommunen-havdar-avtalsbrott/): Bostadsrättsnytt, 2026-11-09
+- [Miljonvite till Gillöga efter brf-svängen på Kungsholmen](https://www.fastighetsnytt.se/segment/bostader/miljonvite-till-gilloga-efter-brf-svangen-pa-kungsholmen/): Fastighetsnytt, 2026-11-26
+- [Miljonvite efter brf-sväng i lyxbygge på Kungsholmen](https://www.di.se/nyheter/miljonvite-efter-brf-svang-i-lyxbygge-pa-kungsholmen/): Dagens industri, 2026-11-27
+- [Olovliga ombyggnationer på Plankstrykaren 21](https://etjanster.stockholm.se/Byggochplantjansten/arende/arende/1101589): Stockholms stad, bygg- och plantjänsten, 2015-05-21
+- [Diskussionstråd om bolaget Gillöga](https://www.flashback.org/t1638180): Flashback
+- [Diskussionstråd om Gillöga Fastigheter och hyresgäster](https://www.flashback.org/t3602304): Flashback
