@@ -1,6 +1,6 @@
 # Gillöga AB, ta ansvar!
 
-> Hyresgäster har samlat tjugo år av tidningsartiklar, myndighetsbeslut, bokslut och kundomdömen om fastighetsbolaget Gillöga AB, även kallat Gillöga Fastigheter, i Stockholm. Sidan drivs inte av bolaget. Senast uppdaterad 2026-12-29.
+> Hyresgäster har samlat tjugo år av tidningsartiklar, myndighetsbeslut, bokslut och kundomdömen om fastighetsbolaget Gillöga AB, även kallat Gillöga Fastigheter, i Stockholm. Sidan drivs inte av bolaget. Senast uppdaterad 2026-12-30.
 
 > In English: tenants have collected twenty years of press coverage, public decisions, annual accounts and customer reviews about the Stockholm property company Gillöga AB (also Gillöga Fastigheter). The site is not run by the company.
 
@@ -20,7 +20,7 @@
 
 - [Startsidan](https://www.xn--gillga-zxa.com/): allt material med källor, diagram och film
 - [Hela innehållet som ren text](https://www.xn--gillga-zxa.com/gilloga.md): samma innehåll i Markdown
-- [Filmen](https://www.xn--gillga-zxa.com/film.html): 1 minut och 45 sekunder, med texten utskriven
+- [Filmen](https://www.xn--gillga-zxa.com/film.html): 2 minuter och 36 sekunder, med texten utskriven
 
 ## Källor
 

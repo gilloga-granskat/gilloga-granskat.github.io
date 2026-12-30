@@ -1,6 +1,6 @@
 # Gillöga AB, ta ansvar!
 
-Hela innehållet på https://www.xn--gillga-zxa.com/ som ren text. Sidan är gjord av hyresgäster och drivs inte av Gillöga AB. Senast uppdaterad 2026-12-29.
+Hela innehållet på https://www.xn--gillga-zxa.com/ som ren text. Sidan är gjord av hyresgäster och drivs inte av Gillöga AB. Senast uppdaterad 2026-12-30.
 
 **Gillöga AB**, även kallat Gillöga Fastigheter, är ett fastighetsbolag i Stockholm som har återkommit i pressen i tjugo år. Det började 2006, när äldre hyresgäster på Tessingården på Gärdet sades upp inför en ombildning. Sedan dess har det handlat om hus som får förfalla och om myndigheter som har fått ingripa. Det senaste gäller ett höghus på Kungsholmen, där bolaget ska betala vite till staden.
 
